@@ -1,5 +1,22 @@
 # 💫 About Me:
-👋 Hi, I'm Kareem — Agentic AI Engineer & Automation Specialist<br><br>I’m an Agentic AI Engineer with over 2 years of hands-on experience building intelligent automation systems that help businesses scale, save time, and increase efficiency using AI.<br><br>I specialize in designing and deploying production-ready AI agents and automation tools, not just prototypes. My work focuses on turning real business workflows into fully automated systems powered by Python, Claude Code, APIs, and modern AI frameworks.<br><br>I collaborate closely with founders, creators, and teams who want to leverage AI to automate operations, lead generation, content workflows, and customer engagement.<br><br>🚀 What I Build for Clients<br><br>🤖 Custom AI Agents for business automation<br><br>💬 Auto DM Systems for lead generation & outreach<br><br>📞 AI Call Agents for inbound and outbound automation<br><br>📅 Appointment Setters & Smart Scheduling Systems<br><br>📲 Social Media Automation & Auto Posting Tools<br><br>🌐 AI-Powered Website Builders<br><br>🗂️ AI Content Calendar & Management Systems<br><br>⚙️ Tailored automation solutions based on business needs<br><br>🧠 Tech Stack & Tools<br><br>Languages: Python<br><br>AI Development: Claude Code, LLM orchestration, agent frameworks<br><br>Automation: APIs, webhooks, workflow automation<br><br>Deployment: Cloud-based systems, scalable pipelines<br><br>Architecture: Agentic workflows, modular automation design<br><br>🎯 Why Work With Me?<br><br>✅ Real-world production experience<br><br>✅ Focus on reliability, scalability, and ROI<br><br>✅ Clear communication & fast iteration<br><br>✅ Client-first problem solving<br><br>✅ Future-ready agentic systems mindset<br><br>I enjoy building long-term automation systems that continuously generate value for businesses — not just one-off scripts.
+👋 Hi, I'm Kareem — Agentic AI Architect<br><br>
+I’m an Agentic AI Architect with 2+ years of experience building smart automation tools that help businesses save time, scale faster, and work smarter using AI.<br><br>
+I design and build production-ready AI agents and automation systems using Python, Claude Code, APIs, and modern AI frameworks — focused on real business use, not just demos.<br><br>
+
+🚀 What I Do<br><br>
+🤖 Custom AI Agents & Business Automation<br><br>
+💬 Auto DM & Lead Generation Systems<br><br>
+📞 AI Call Agents & Appointment Setters<br><br>
+📅 Smart Scheduling & Workflow Automation<br><br>
+📲 Social Media Automation Tools<br><br>
+🌐 AI-Powered Websites<br><br>
+🗂️ AI Content Management Systems<br><br>
+
+🧠 Tech Stack<br><br>
+Python • Claude Code • APIs • Agent Frameworks • Cloud Automation<br><br>
+
+📬 Open to client projects and collaborations.
+
 
 
 ## 🌐 Socials:
